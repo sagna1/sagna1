@@ -1,0 +1,3 @@
+# fonds d'écran générés en local
+*.png
+!samples/*
